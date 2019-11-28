@@ -33,7 +33,7 @@ The constructor has three parameters
 ```javascript
 constructor(seq, sketch, config)
 ```
-- *seq*: This is an instance of SequenceGenerator, it is **not a list**, and can't be accessed with the brackets [], but provides a method seq.getElement(n) that returns the nth number.
+- *seq*: This is an instance of [SequenceGenerator](https://github.com/katestange/Numberscope/wiki/Sequences#sequencegenerator-class), it is **not a list**, and can't be accessed with the brackets [], but provides a method seq.getElement(n) that returns the nth number.
 - *sketch*: There is no global p5 instance, *sketch* is the only way to call p5 functions and access properties, the reason we do this is to be able to draw an arbitrary number of canvases at the same time. 
 - *config*: This is where you will receive all the config values specific to your drawing tool, defined via a schema, which is the second thing module file must have.
 
