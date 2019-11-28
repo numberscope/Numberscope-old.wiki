@@ -69,7 +69,7 @@ const SCHEMA_AmazingModule = {
 ```
 This will generate in the user interface the following:
 
-![GitHub Logo](amazingModulePic.png)
+![](https://github.com/katestange/Numberscope/blob/master/amazingModulePic.png)
 
 Which can then be accessed like so:
 ```javascript
